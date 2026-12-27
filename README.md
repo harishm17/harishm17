@@ -20,7 +20,7 @@ I built these three products outside work. All three are live and open source. [
 
 <table>
   <tr>
-    <td width="44%" valign="top"><a href="https://readablestem.com"><img src="images/readablestem.png" alt="ReadableSTEM's review screen: a page of a sample PDF beside a decision for the instructor."></a></td>
+    <td width="44%" valign="top"><a href="https://readablestem.com"><img src="images/readablestem.png" alt="ReadableSTEM's demo page: equations from a physics section, each with what a screen reader says from the PDF and from the web page."></a></td>
     <td valign="top"><b><a href="https://readablestem.com">ReadableSTEM</a></b><br>
     Turns STEM course PDFs into web pages a screen reader can read, equations included. A vision model reads each page, and code checks its reading against the PDF's own text. The latest test found a serious error on 1 of 170 typed course pages, and all six tests together on 23 of 840.<br>
     <a href="https://readablestem.com/demo">Demo</a> · <a href="https://readablestem.com/limits#accuracy">Test results</a> · <a href="https://github.com/harishm17/readablestem">Source</a></td>
@@ -29,7 +29,7 @@ I built these three products outside work. All three are live and open source. [
 
 <table>
   <tr>
-    <td width="44%" valign="top"><a href="https://studymargins.com"><img src="images/margins.png" alt="Margins' plan page for a sample course: the exam in 16 days, and today's sessions, a review, a quiz and a topic that starts with a short warm-up."></a></td>
+    <td width="44%" valign="top"><a href="https://studymargins.com"><img src="images/margins.png" alt="Margins' Today page for a sample course: 16 days to the exam, and today's reviews and new topic with the minutes each takes."></a></td>
     <td valign="top"><b><a href="https://studymargins.com">Margins</a></b><br>
     A study app that makes you try before it helps, built on your own course files. The tutor's hint level is enforced in server code, and scripted students test whether it gives the answer away: <a href="https://github.com/harishm17/margins/blob/main/evals/results/2026-11-02-practice-final-rerun.md">0 of 172 replies did</a>.<br>
     <a href="https://studymargins.com/evaluation">Evaluation</a> · <a href="https://github.com/harishm17/margins">Source</a></td>
@@ -38,7 +38,7 @@ I built these three products outside work. All three are live and open source. [
 
 <table>
   <tr>
-    <td width="44%" valign="top"><a href="https://holdbrief.com"><img src="images/holdbrief.png" alt="Holdbrief's view of Microsoft: Keep, the price inside its fair zone, and a year of prices with that day's fair zone shaded."></a></td>
+    <td width="44%" valign="top"><a href="https://holdbrief.com"><img src="images/holdbrief.png" alt="Holdbrief's page for NVIDIA in the public demo: the price, the stance with its reason, and what changed."></a></td>
     <td valign="top"><b><a href="https://holdbrief.com">Holdbrief</a></b><br>
     A daily brief on the US and Indian stocks you follow. Code sets every number and call, an LLM writes the explanation, and a checker removes any sentence it can't trace to the facts.<br>
     <a href="https://holdbrief.com/today">Live demo</a> · <a href="https://github.com/harishm17/holdbrief">Source</a></td>
