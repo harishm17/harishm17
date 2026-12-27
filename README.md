@@ -23,7 +23,7 @@ I built these three products outside work. All three are live and open source. [
     <td width="44%" valign="top"><a href="https://readablestem.com"><img src="images/readablestem.png" alt="ReadableSTEM's demo page: equations from a physics section, each with what a screen reader says from the PDF and from the web page."></a></td>
     <td valign="top"><b><a href="https://readablestem.com">ReadableSTEM</a></b><br>
     Turns STEM course PDFs into web pages a screen reader can read, equations included. A vision model reads each page, and code checks its reading against the PDF's own text. The latest test found a serious error on 1 of 170 typed course pages, and all six tests together on 23 of 840.<br>
-    <a href="https://readablestem.com/demo">Demo</a> · <a href="https://readablestem.com/limits#accuracy">Test results</a> · <a href="https://github.com/harishm17/readablestem">Source</a></td>
+    <a href="https://readablestem.com/demo/compare">Demo</a> · <a href="https://readablestem.com/limits#accuracy">Test results</a> · <a href="https://github.com/harishm17/readablestem">Source</a></td>
   </tr>
 </table>
 
