@@ -6,24 +6,24 @@ I'm a software engineer at [Purgo AI](https://www.purgo.ai/) in the San Francisc
 
 ### At Purgo AI, since 2025
 
-**[Designing retrieval and code review for a data-engineering agent](https://harishmanoharan.com/work/agent-retrieval/?ref=github-readme)**
+**Designing retrieval and code review for a data-engineering agent**
 
 I designed the agent's retrieval: the pipeline that picks the few tables the LLM sees out of hundreds. Its hard case is a table the ticket needs but never mentions, so my fix follows the dbt lineage of the models the ticket does name. On a benchmark of 103 real tickets it cut missed tables from 79 to 24, with no extra LLM call. I also built several of the checks in the loop that reviews the agent's code.
 
-**[Testing LLMs and Databricks platforms for regulated use](https://harishmanoharan.com/work/llm-evaluation/?ref=github-readme)**
+**Testing LLMs and Databricks platforms for regulated use**
 
 I built both products end to end. Life-sciences companies use them to validate an AI model or a Databricks platform before regulated (GxP) work. Each run ends in a report the customer signs for its auditors.
 
 ### Projects
 
-I built these three products outside work. All three are live and open source, and each has a write-up.
+I built these three products outside work. All three are live and open source. [All my work, with results](https://harishmanoharan.com/work/?ref=github-readme), is on my site.
 
 <table>
   <tr>
     <td width="44%" valign="top"><a href="https://readablestem.com"><img src="images/readablestem.png" alt="ReadableSTEM's review screen: a page of a sample PDF beside a decision for the instructor."></a></td>
     <td valign="top"><b><a href="https://readablestem.com">ReadableSTEM</a></b><br>
-    Turns STEM course PDFs into web pages a screen reader can read. In a test registered before it ran, on 1,715 equations it had never seen, it matched a Claude Opus chatbot on accuracy with about half the silent errors (wrong equations with no warning) at a third of the cost.<br>
-    <a href="https://harishmanoharan.com/work/readablestem/?ref=github-readme">Write-up</a> · <a href="https://harishmanoharan.com/work/readablestem-evaluation/?ref=github-readme">Evaluation</a> · <a href="https://github.com/harishm17/readablestem">Source</a></td>
+    Turns STEM course PDFs into web pages a screen reader can read, equations included. A vision model reads each page, and code checks its reading against the PDF's own text. The latest test found a serious error on 1 of 170 typed course pages, and all six tests together on 23 of 840.<br>
+    <a href="https://readablestem.com/demo">Demo</a> · <a href="https://readablestem.com/limits#accuracy">Test results</a> · <a href="https://github.com/harishm17/readablestem">Source</a></td>
   </tr>
 </table>
 
@@ -31,8 +31,8 @@ I built these three products outside work. All three are live and open source, a
   <tr>
     <td width="44%" valign="top"><a href="https://studymargins.com"><img src="images/margins.png" alt="Margins' plan page for a sample course: the exam in 16 days, and today's sessions, a review, a quiz and a topic that starts with a short warm-up."></a></td>
     <td valign="top"><b><a href="https://studymargins.com">Margins</a></b><br>
-    A study app that makes you try before it helps, built on your own course files. The tutor's hint level is enforced in server code, and scripted students test whether it gives the answer away: in the latest run, 0 of 172 replies did.<br>
-    <a href="https://harishmanoharan.com/work/margins/?ref=github-readme">Write-up</a> · <a href="https://studymargins.com/evaluation">Evaluation</a> · <a href="https://github.com/harishm17/margins">Source</a></td>
+    A study app that makes you try before it helps, built on your own course files. The tutor's hint level is enforced in server code, and scripted students test whether it gives the answer away: <a href="https://github.com/harishm17/margins/blob/main/evals/results/2026-11-02-practice-final-rerun.md">0 of 172 replies did</a>.<br>
+    <a href="https://studymargins.com/evaluation">Evaluation</a> · <a href="https://github.com/harishm17/margins">Source</a></td>
   </tr>
 </table>
 
@@ -41,7 +41,7 @@ I built these three products outside work. All three are live and open source, a
     <td width="44%" valign="top"><a href="https://holdbrief.com"><img src="images/holdbrief.png" alt="Holdbrief's view of Microsoft: Keep, the price inside its fair zone, and a year of prices with that day's fair zone shaded."></a></td>
     <td valign="top"><b><a href="https://holdbrief.com">Holdbrief</a></b><br>
     A daily brief on the US and Indian stocks you follow. Code sets every number and call, an LLM writes the explanation, and a checker removes any sentence it can't trace to the facts.<br>
-    <a href="https://harishmanoharan.com/work/holdbrief/?ref=github-readme">Write-up</a> · <a href="https://holdbrief.com/today">Live demo</a> · <a href="https://github.com/harishm17/holdbrief">Source</a></td>
+    <a href="https://holdbrief.com/today">Live demo</a> · <a href="https://github.com/harishm17/holdbrief">Source</a></td>
   </tr>
 </table>
 
