@@ -1,10 +1,12 @@
 ## Hi, I'm Harish
 
-I'm a software engineer at [Purgo AI](https://www.purgo.ai/) in the San Francisco Bay Area. I work on our data-engineering agent, a multi-agent LangGraph system that turns a data team's ticket into PySpark, SQL and dbt code. My work covers the whole agent: retrieval, context engineering, prompts, orchestration and evals.
+I'm a software engineer in the San Francisco Bay Area. I build AI agents and the code that checks their work: in each project below a model reads or writes, and code decides what gets through.
+
+Until November 2026 I was at [Purgo AI](https://www.purgo.ai/), on a multi-agent LangGraph system that turns a data team's ticket into PySpark, SQL and dbt code. I worked on the whole agent: retrieval, context engineering, prompts, orchestration and evals.
 
 [harishmanoharan.com](https://harishmanoharan.com?ref=github-readme) · [Resume](https://harishmanoharan.com/HarishManoharan.pdf?ref=github-readme) · [LinkedIn](https://www.linkedin.com/in/harishm17/) · [Email](mailto:harish_manoharan@outlook.com)
 
-### At Purgo AI, since 2025
+### At Purgo AI, 2025–26
 
 **Designing retrieval and code review for a data-engineering agent**
 
@@ -16,7 +18,7 @@ I built both products end to end. Life-sciences companies use them to validate a
 
 ### Projects
 
-I built these three products outside work. All three are live and open source. [All my work, with results](https://harishmanoharan.com/work/?ref=github-readme), is on my site.
+The first three are live, and all four are open source. [All my work, with results](https://harishmanoharan.com/work/?ref=github-readme), is on my site.
 
 <table>
   <tr>
@@ -44,6 +46,8 @@ I built these three products outside work. All three are live and open source. [
     <a href="https://holdbrief.com/today">Live demo</a> · <a href="https://github.com/harishm17/holdbrief">Source</a></td>
   </tr>
 </table>
+
+**[Sign-Off](https://github.com/harishm17/personal-agent-hack)** is a shopping agent that buys only within limits an approver has signed on their phone. Changing a limit, a pick or a price breaks the signature. It won the Superlinked track at the tokens& Personal Agents Hackathon (November 2026).
 
 ### Background
 
