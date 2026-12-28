@@ -1,6 +1,6 @@
 ## Hi, I'm Harish
 
-I'm a software engineer in the San Francisco Bay Area. I build AI agents and the code that checks their work: in each project below a model reads or writes, and code decides what gets through.
+I'm a software engineer in the San Francisco Bay Area. I build AI agents and the backend they run on. In each project below a model reads or writes, and code decides what gets through.
 
 Until November 2026 I was at [Purgo AI](https://www.purgo.ai/), on a multi-agent LangGraph system that turns a data team's ticket into PySpark, SQL and dbt code. I worked on the whole agent: retrieval, context engineering, prompts, orchestration and evals.
 
