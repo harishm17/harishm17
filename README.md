@@ -18,7 +18,7 @@ I built both products end to end. Life-sciences companies use them to validate a
 
 ### Projects
 
-The first three are live, and all four are open source. [All my work, with results](https://harishmanoharan.com/work/?ref=github-readme), is on my site.
+The first three are live, and all four are open source. [Try them and see their results](https://harishmanoharan.com/projects/?ref=github-readme) on my site.
 
 <table>
   <tr>
